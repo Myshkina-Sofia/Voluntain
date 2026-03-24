@@ -1,0 +1,9 @@
+{
+    "port":  3307,
+    "hostForEmulator":  "10.0.2.2",
+    "dbPassword":  "voluntain_local_123",
+    "pid":  16748,
+    "dbName":  "voluntain_local",
+    "startedAt":  "2026-03-13T22:10:16.2358386+05:00",
+    "dbUser":  "voluntain_app"
+}
